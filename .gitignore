@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+exports/
+*.db
+*.sqlite
+*.log
+*.egg-info/
+
+# Never commit private browser data copies
+Bookmarks
+Bookmarks.bak
+Local State
