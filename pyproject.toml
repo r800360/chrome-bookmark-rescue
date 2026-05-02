@@ -1,0 +1,12 @@
+[project]
+name = "chrome-bookmark-rescue"
+version = "0.1.0"
+description = "Rescue, clean, deduplicate, and organize Chrome bookmarks across multiple profiles."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
